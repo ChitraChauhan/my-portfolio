@@ -37,7 +37,7 @@ export default function Footer() {
                 CC
               </span>
               <span className="text-lg font-bold text-slate-900 dark:text-white tracking-tight">
-                Chitra Chauhan
+                Chitra Sankariya
               </span>
             </div>
 
@@ -118,7 +118,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>&copy; {currentYear} Chitra Chauhan. All rights reserved.</p>
+          <p>&copy; {currentYear} Chitra Sankariya. All rights reserved.</p>
           <p className="flex items-center gap-1.5 font-mono">
             Crafted with Next.js, TypeScript & Tailwind CSS
           </p>

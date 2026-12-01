@@ -72,7 +72,7 @@ export default async function handler(
     const confirmationMailOptions = {
       from: process.env.GMAIL_USER,
       to: email,
-      subject: 'Thank you for contacting me - Chitra Chauhan',
+      subject: 'Thank you for contacting me - Chitra Sankariya',
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f8f9fa;">
           <div style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
@@ -90,7 +90,7 @@ export default async function handler(
             
             <p style="color: #374151; line-height: 1.6;">
               Best regards,<br>
-              Chitra Chauhan
+              Chitra Sankariya
             </p>
             
             <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 14px;">

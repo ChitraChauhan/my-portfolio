@@ -11,7 +11,7 @@ export default function App({ Component, pageProps }: AppProps) {
   return (
     <ThemeProvider>
       <Head>
-        <title>Chitra Chauhan | Senior Software Developer</title>
+        <title>Chitra Sankariya | Senior Software Developer</title>
         <meta
           name="description"
           content="Senior Software Developer with 7+ years of experience specializing in full-stack web applications, MEAN & MERN stacks, Angular, React, Next.js, and Node.js."

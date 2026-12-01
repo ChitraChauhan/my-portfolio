@@ -85,7 +85,7 @@ export default function Hero() {
               variants={item}
               className="text-lg sm:text-xl text-slate-600 dark:text-slate-300 font-normal leading-relaxed mb-6 max-w-2xl"
             >
-              Hi, I&apos;m <strong className="font-semibold text-slate-900 dark:text-white">Chitra Chauhan</strong>. I specialize in transforming complex product visions into intuitive, secure, and production-grade software using the <strong className="font-semibold text-slate-900 dark:text-white">MEAN & MERN stacks</strong>.
+              Hi, I&apos;m <strong className="font-semibold text-slate-900 dark:text-white">Chitra Sankariya</strong>. I specialize in transforming complex product visions into intuitive, secure, and production-grade software using the <strong className="font-semibold text-slate-900 dark:text-white">MEAN & MERN stacks</strong>.
             </motion.p>
 
             {/* Core Tech Stack Badges */}
@@ -156,7 +156,7 @@ export default function Hero() {
                 <div className="relative aspect-[4/5] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
                   <Image
                     src="/images/my_photo.png"
-                    alt="Chitra Chauhan - Senior Software Developer"
+                    alt="Chitra Sankariya - Senior Software Developer"
                     width={400}
                     height={500}
                     priority
@@ -168,7 +168,7 @@ export default function Hero() {
                 <div className="p-4 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-t border-slate-100 dark:border-slate-800">
                   <div className="flex items-center justify-between">
                     <div>
-                      <h3 className="text-sm font-bold text-slate-900 dark:text-white">Chitra Chauhan</h3>
+                      <h3 className="text-sm font-bold text-slate-900 dark:text-white">Chitra Sankariya</h3>
                       <p className="text-xs text-slate-500 dark:text-slate-400 font-mono">Senior Software Developer</p>
                     </div>
                     <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-semibold">

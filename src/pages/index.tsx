@@ -21,13 +21,13 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 transition-colors duration-200">
       <Head>
-        <title>Chitra Chauhan | Senior Full Stack Developer</title>
+        <title>Chitra Sankariya | Senior Full Stack Developer</title>
         <meta
           name="description"
-          content="Chitra Chauhan - Senior Software Developer with 7+ years of experience in MEAN & MERN stacks, Angular, React, Next.js, Node.js, Express, NestJS, and MongoDB."
+          content="Chitra Sankariya - Senior Software Developer with 7+ years of experience in MEAN & MERN stacks, Angular, React, Next.js, Node.js, Express, NestJS, and MongoDB."
         />
-        <meta name="keywords" content="Chitra Chauhan, Full Stack Developer, Senior Software Developer, Angular, React, Node.js, NestJS, MongoDB, MEAN stack, MERN stack" />
-        <meta property="og:title" content="Chitra Chauhan | Senior Full Stack Developer" />
+        <meta name="keywords" content="Chitra Sankariya, Full Stack Developer, Senior Software Developer, Angular, React, Node.js, NestJS, MongoDB, MEAN stack, MERN stack" />
+        <meta property="og:title" content="Chitra Sankariya | Senior Full Stack Developer" />
         <meta property="og:description" content="7+ years of experience delivering scalable enterprise & SaaS web solutions." />
         <meta property="og:type" content="website" />
         <link rel="icon" href="/favicon.ico" />

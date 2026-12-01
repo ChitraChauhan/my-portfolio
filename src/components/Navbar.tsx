@@ -71,11 +71,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? 'bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm'
-          : 'bg-white/60 dark:bg-slate-950/60 backdrop-blur-sm'
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
+        ? 'bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm'
+        : 'bg-white/60 dark:bg-slate-950/60 backdrop-blur-sm'
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
@@ -90,7 +89,7 @@ export default function Navbar() {
               </span>
               <div className="flex flex-col">
                 <span className="text-base font-bold text-slate-900 dark:text-white tracking-tight leading-none group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                  Chitra Chauhan
+                  Chitra Sankariya
                 </span>
                 <span className="text-xs text-slate-500 dark:text-slate-400 font-mono mt-0.5">
                   Senior Developer
@@ -107,11 +106,10 @@ export default function Navbar() {
                 <button
                   key={link.name}
                   onClick={() => scrollToSection(link.sectionId)}
-                  className={`px-4 py-1.5 text-sm font-medium rounded-full transition-all duration-200 ${
-                    isActive
-                      ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-white shadow-sm'
-                      : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-white/50 dark:hover:bg-slate-700/50'
-                  }`}
+                  className={`px-4 py-1.5 text-sm font-medium rounded-full transition-all duration-200 ${isActive
+                    ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-white shadow-sm'
+                    : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-white/50 dark:hover:bg-slate-700/50'
+                    }`}
                 >
                   {link.name}
                 </button>
@@ -142,31 +140,28 @@ export default function Navbar() {
                 <div className="absolute right-0 mt-2 w-36 rounded-xl bg-white dark:bg-slate-850 p-1.5 shadow-xl border border-slate-200 dark:border-slate-700 z-50 animate-fade-in text-xs font-medium">
                   <button
                     onClick={() => setTheme('light')}
-                    className={`flex items-center gap-2 w-full px-2.5 py-1.5 rounded-lg transition-colors ${
-                      theme === 'light'
-                        ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
-                        : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
-                    }`}
+                    className={`flex items-center gap-2 w-full px-2.5 py-1.5 rounded-lg transition-colors ${theme === 'light'
+                      ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
+                      : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                      }`}
                   >
                     <SunIcon className="w-4 h-4 text-amber-500" /> Light
                   </button>
                   <button
                     onClick={() => setTheme('dark')}
-                    className={`flex items-center gap-2 w-full px-2.5 py-1.5 rounded-lg transition-colors ${
-                      theme === 'dark'
-                        ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
-                        : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
-                    }`}
+                    className={`flex items-center gap-2 w-full px-2.5 py-1.5 rounded-lg transition-colors ${theme === 'dark'
+                      ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
+                      : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                      }`}
                   >
                     <MoonIcon className="w-4 h-4 text-blue-400" /> Dark
                   </button>
                   <button
                     onClick={() => setTheme('system')}
-                    className={`flex items-center gap-2 w-full px-2.5 py-1.5 rounded-lg transition-colors ${
-                      theme === 'system'
-                        ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
-                        : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
-                    }`}
+                    className={`flex items-center gap-2 w-full px-2.5 py-1.5 rounded-lg transition-colors ${theme === 'system'
+                      ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
+                      : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                      }`}
                   >
                     <ComputerDesktopIcon className="w-4 h-4 text-slate-500" /> System
                   </button>
@@ -222,11 +217,10 @@ export default function Navbar() {
                 <button
                   key={link.name}
                   onClick={() => scrollToSection(link.sectionId)}
-                  className={`block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-                    isActive
-                      ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
-                      : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
-                  }`}
+                  className={`block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium transition-colors ${isActive
+                    ? 'bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-semibold'
+                    : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                    }`}
                 >
                   {link.name}
                 </button>
