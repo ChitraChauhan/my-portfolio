@@ -59,7 +59,8 @@ export default function About() {
                 With over <strong className="font-semibold text-slate-900 dark:text-white">7+ years of professional experience</strong> in web engineering, I specialize in architecting and delivering full-stack web solutions from initial concept to high-scale production.
               </p>
               <p>
-                My journey spans enterprise software, dynamic media hubs, SaaS management platforms, and collaborative tools. On the frontend, I build responsive, accessible, and reactive interfaces using <strong className="font-semibold text-slate-900 dark:text-white">Angular, React, and Next.js</strong>. On the backend, I engineer modular microservices and RESTful APIs using <strong className="font-semibold text-slate-900 dark:text-white">Node.js, Express.js, and NestJS</strong>, backed by optimized <strong className="font-semibold text-slate-900 dark:text-white">MongoDB</strong> database models.
+                Throughout my career, I have worked on enterprise-grade applications across Healthcare /
+                HealthTech, Enterprise SaaS, Asset Management, and Media & Entertainment domains On the frontend, I build responsive, accessible, and reactive interfaces using <strong className="font-semibold text-slate-900 dark:text-white">Angular, React, and Next.js</strong>. On the backend, I engineer modular microservices and RESTful APIs using <strong className="font-semibold text-slate-900 dark:text-white">Node.js, Express.js, and NestJS</strong>, backed by optimized <strong className="font-semibold text-slate-900 dark:text-white">MongoDB</strong> database models.
               </p>
               <p>
                 I prioritize sustainable engineering: writing clean, well-tested code, establishing clear separation of concerns, and creating seamless developer and user experiences.

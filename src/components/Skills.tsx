@@ -47,7 +47,6 @@ export default function Skills() {
       icon: ServerIcon,
       description: 'Designing performant REST APIs, microservices, and asynchronous event-driven server architectures.',
       items: [
-        'Java',
         'Node.js',
         'Express',
         'Nest.js',
@@ -63,10 +62,7 @@ export default function Skills() {
       description: 'Optimizing schema design, indexes, aggregations, and high-throughput data operations.',
       items: [
         'MongoDB',
-        'Mongoose',
-        'Database Optimization',
-        'Data Modeling',
-        'Aggregation Pipelines',
+        'PSQL'
       ],
     },
     {
@@ -104,7 +100,6 @@ export default function Skills() {
       items: [
         'Technical Leadership',
         'Problem Solving',
-        'Agile / Scrum',
         'Code Reviews',
         'Mentorship',
         'Time Management',
@@ -116,9 +111,9 @@ export default function Skills() {
       icon: LanguageIcon,
       description: 'Multilingual communication for international and cross-regional engineering teams.',
       items: [
-        'English (Professional)',
-        'Gujarati (Native)',
-        'Hindi (Fluent)',
+        'English',
+        'Gujarati',
+        'Hindi',
       ],
     },
   ];
@@ -166,11 +161,10 @@ export default function Skills() {
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 ${
-                  isActive
-                    ? 'bg-blue-600 text-white shadow-sm'
-                    : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white border border-slate-200/80 dark:border-slate-700/80 hover:bg-slate-50 dark:hover:bg-slate-750'
-                }`}
+                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 ${isActive
+                  ? 'bg-blue-600 text-white shadow-sm'
+                  : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white border border-slate-200/80 dark:border-slate-700/80 hover:bg-slate-50 dark:hover:bg-slate-750'
+                  }`}
               >
                 {tab.label}
               </button>

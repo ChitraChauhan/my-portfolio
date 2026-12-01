@@ -23,10 +23,16 @@ export default function Experience() {
       description:
         'Leading full-stack and frontend development of multiple client and enterprise SaaS applications across media, business management, and healthcare domains.',
       highlights: [
-        'Architected and maintained high-traffic web applications including MovieRanker, Altavod, and OKR Steering using Angular (v2 to v13+), NGXS, and RxJS.',
-        'Engineered SSR capabilities using Angular Universal and implemented performance optimizations like asset lazy-loading to dramatically reduce initial load times.',
-        'Developed end-to-end SaaS platforms such as Coables with Node.js, Express, MongoDB, and React, including custom dynamic scheduling engines and multi-role JWT security.',
-        'Championed clean code quality, architectural best practices, component reusability, and mentored engineering peers.',
+        'Delivered full-stack and frontend features across enterprise-grade applications, contributing 10+ features while collaborating with a team of 4–5 developers.',
+        'Led technical implementation by mentoring junior developers, reviewing pull requests, distributing tasks, and contributing to architectural and technical design decisions.',
+        'Developed and enhanced ProgressMaker, an enterprise KPI and Strategy Management Platform, using Angular, TypeScript, NGXS, RxJS, Syncfusion Query Builder, and D3.js.',
+        'Improved ProgressMaker application performance by optimizing data processing algorithms from O(n²) to O(n) using map-based lookups, reducing page load time from 5 minutes to 1 minute (80% improvement).',
+        'Built and maintained React-based MaxAssist modules covering asset management, maintenance, workforce, inventory, and purchase-order workflows.',
+        'Developed scalable REST APIs and backend services for Coables using Node.js, Express.js, and MongoDB, implementing JWT authentication, role-based access control, and appointment-management workflows.',
+        'Architected and maintained high-traffic web applications, including MovieRanker and Altavod, using Angular (v2–v13+), RxJS, and NGXS.',
+        'Implemented Server-Side Rendering (SSR) using Angular Universal and optimized frontend performance through lazy loading, reusable components, and efficient application architecture.',
+        'Integrated Sentry for frontend error monitoring and leveraged browser profiling and performance tools to identify bottlenecks, troubleshoot issues, and improve application reliability.',
+        'Collaborated with cross-functional teams on requirement analysis, technical discussions, task estimation, implementation planning, code reviews, and production issue resolution.'
       ],
       skills: ['Angular', 'React', 'Node.js', 'Express', 'NestJS', 'MongoDB', 'NGXS', 'RxJS', 'AWS', 'Tailwind CSS'],
     },
