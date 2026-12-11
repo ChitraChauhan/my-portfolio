@@ -5,8 +5,10 @@ import {
   SunIcon,
   MoonIcon,
   ComputerDesktopIcon,
+  ArrowDownTrayIcon,
 } from '@heroicons/react/24/outline';
 import { useTheme } from '@/context/ThemeContext';
+import { RESUME_FILENAME, RESUME_PATH } from '@/constants/resume';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -169,6 +171,16 @@ export default function Navbar() {
               )}
             </div>
 
+            {/* Resume Download CTA */}
+            <a
+              href={RESUME_PATH}
+              download={RESUME_FILENAME}
+              className="hidden lg:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700/80 border border-slate-200/60 dark:border-slate-700/60 transition-all duration-200"
+            >
+              <ArrowDownTrayIcon className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+              <span>Resume</span>
+            </a>
+
             {/* Quick Contact CTA */}
             <button
               onClick={() => scrollToSection('contact')}
@@ -226,7 +238,16 @@ export default function Navbar() {
                 </button>
               );
             })}
-            <div className="pt-3 border-t border-slate-100 dark:border-slate-800">
+            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-col gap-2">
+              <a
+                href={RESUME_PATH}
+                download={RESUME_FILENAME}
+                onClick={() => setIsOpen(false)}
+                className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+              >
+                <ArrowDownTrayIcon className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                Download Resume
+              </a>
               <button
                 onClick={() => scrollToSection('contact')}
                 className="w-full text-center py-2.5 px-4 rounded-lg text-sm font-semibold bg-blue-600 text-white hover:bg-blue-700 transition-colors"

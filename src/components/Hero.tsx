@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { ArrowRightIcon, SparklesIcon } from '@heroicons/react/24/outline';
+import { ArrowDownTrayIcon, ArrowRightIcon, SparklesIcon } from '@heroicons/react/24/outline';
+import { RESUME_FILENAME, RESUME_PATH } from '@/constants/resume';
 
 const container = {
   hidden: { opacity: 0 },
@@ -112,6 +113,15 @@ export default function Hero() {
                 View Featured Projects
                 <ArrowRightIcon className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
+
+              <a
+                href={RESUME_PATH}
+                download={RESUME_FILENAME}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-850 hover:bg-slate-50 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700/80 shadow-sm transition-all duration-200 text-sm sm:text-base group"
+              >
+                <ArrowDownTrayIcon className="w-4 h-4 text-blue-600 dark:text-blue-400 group-hover:translate-y-0.5 transition-transform" />
+                Download Resume
+              </a>
 
               <button
                 onClick={() => scrollTo('contact')}

@@ -8,7 +8,9 @@ import {
   ClipboardIcon,
   CheckCircleIcon,
   PaperAirplaneIcon,
+  ArrowDownTrayIcon,
 } from '@heroicons/react/24/outline';
+import { RESUME_FILENAME, RESUME_PATH } from '@/constants/resume';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -104,10 +106,20 @@ export default function Contact() {
                 I&apos;m open to discussing full-time senior engineering roles, technical architecture consulting, and high-impact web development projects.
               </p>
 
-              {/* Status Indicator */}
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/40">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                Available for New Challenges
+              {/* Status Indicator & Resume Download */}
+              <div className="flex flex-wrap items-center gap-3">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/40">
+                  <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                  Available for New Challenges
+                </div>
+                <a
+                  href={RESUME_PATH}
+                  download={RESUME_FILENAME}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 hover:bg-blue-100 dark:hover:bg-blue-900/60 border border-blue-200 dark:border-blue-800/40 transition-colors"
+                >
+                  <ArrowDownTrayIcon className="w-3.5 h-3.5" />
+                  Download Resume
+                </a>
               </div>
             </div>
 
